@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scarletbodhisattva's Blog</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+    body {
+        background-image: url('images/blogbk.png');
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: url('cursor/idle.cur'), pointer;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .blog-container {
+        width: 90%;
+        max-width: 800px;
+        height: 60vh;
+        overflow: auto;
+        border: 2px solid rgba(255,255,255,0.18);
+        border-radius: 8px;
+        padding: 16px;
+        background: rgba(0,0,0,0.45);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        color: #fff;
+        position: fixed;
+        left:70%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+       .back-gif {
+           position: fixed;
+           top: 70px;
+           left: 70px;
+           z-index: 999;
+           display: block;
+       }
+       .back-gif img {
+           width: 200px;
+           height: 200px;
+           object-fit: contain;
+           border-radius: 6px;
+           cursor: pointer;
+           transition: transform 120ms ease, box-shadow 180ms ease;
+
+         }
+    
+    .blog-container::-webkit-scrollbar { width: 10px; }
+    .blog-container::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 8px; }
+    .blog-container::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.18); border-radius: 8px; }
+    </style>
+</head>
+<body>
+     <a href="main.html" class="back-gif" aria-label="Back to blog index">
+        <img src="images/back button 2.png" alt="Back to home">
+    </a>
+    <audio autoplay loop muted>
+        <source src="audio/blog-index-sound.mp3" type="audio/mpeg">
+    </audio>
+    
+   
+    <div class="blog-container">
+
+     <a href="blogs/67 is a surrealist happening.html" style="text-decoration: none;"><h3 style="color: aliceblue;">67 is a surrealist happening - 23 avril 2026</h3></a>
+    <a href="blogs/off the wall by micheal jackson.html" style="text-decoration: none;"><h3 style="color: aliceblue;">Off the wall by micheal jackson - 26 avril 2026</h3></a>
+    <a href="blogs/I want to be in the epicentre of the next nuclear explosion.html" style="text-decoration: none;"><h3 style="color: aliceblue;">I want to be in the epicentre of the next nuclear explosion - 31 mars 2026</h3></a>
+    <a href="blogs/gods and monster.html" style="text-decoration: none;"><h3 style="color: aliceblue;">God's and monsters - 26 novembre 2025</h3></a>
+    <a href="blogs/i-spent-the-whole-year-marx.html" style="text-decoration: none;"><h3 style="color: aliceblue;"> I spent the whole year(...) bataille and marx - 19 novembre 2025 </h3></a>
+   
+</html>
+
