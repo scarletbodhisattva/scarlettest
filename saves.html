@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>saves</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+</head>
+<body>
+    <style>
+        body {
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: url('cursor/idle.cur'), pointer;
+            height: 100vh;
+            margin: 0;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        img {
+            width: 450px;
+            height: 450px;
+            animation: float 3s ease-in-out infinite;
+            filter: drop-shadow(0 0 100px green);
+        }
+    </style>
+
+    <img src="images/jesusmotherboard.png" alt="jesusmotherboard" />
+    
+</body>
+</html>

@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title> cool websitez </title> 
+   <link rel="stylesheet" type="text/css" href="style.css">
+
+   <style>
+body {
+  background-image: url("images/524.GIF");
+  background-repeat: repeat;
+  cursor: url('cursor/idle.cur'), default;
+  margin: 0;
+}
+
+
+#flashlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+
+  background: radial-gradient(
+    circle 700px at center,
+    transparent 0%,
+    rgba(0, 0, 0, 0.88) 75%
+  );
+
+  mix-blend-mode: multiply;
+}
+
+
+.back-gif {
+  position: fixed;
+  top: 70px;
+  left: 70px;
+  z-index: 1000;
+  display: block;
+}
+
+a:hover {
+  cursor: url('cursor/sword.cur'), pointer;
+}
+
+.back-gif img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.back-gif img:active {
+  transform: scale(0.96);
+}
+</style>
+</head>
+
+<body>
+
+
+<div id="flashlight"></div>
+
+<a href="main.html" class="back-gif" aria-label="Back to blog index">
+    <img src="../images/candleburnig.gif" alt="Back to blog index">
+</a>
+
+<div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:100vh;background-position:center;margin:0;padding:10px;position:relative;z-index:1;">
+
+  <a href="#" onclick="playMusic()">
+    <img src="images/bureau1.gif" alt="blog 4 image" style="width:100%;max-width:600px;height:auto;object-fit:contain;margin-bottom:20px;z-index:3;">
+  </a>
+  <audio id="music" src="audio/Sparks.mp3" volume="0.5"></audio>
+
+  <script>
+    function playMusic() {
+    const music = document.getElementById("music");
+    if (music.paused) {
+      music.volume = 0.5; 
+      music.play();
+    } else {
+      music.pause();
+    }
+    }
+  </script>
+
+  <div style="max-width:600px;padding:40px;border:none;border-radius:8px;position:relative;z-index:2;">
+
+    <h2 style="color:antiquewhite;text-align:center;">
+      Website i think are worth the detour
+    </h2>
+    <p style="color:rgb(255, 204, 204);text-align:center;">
+      The speakers plays : Sparks by Faith and the muse
+    </p>
+
+    <p style="color:antiquewhite;text-align:center;">
+      Lady Nymph's Primordial Dungeon is truly a hidden gem in the vast expanse of the internet. She's an eternal inspiration for I
+    </p>
+
+    <a href="https://nymphblood.neocities.org" target="_blank" style="display:block;text-align:center;">
+      <img src="images/buttonlinks/primordial dungeon.gif" alt="Primordial Dungeon" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+    <p style="color:antiquewhite;text-align:center;">
+      Sanguinaria is a cool online goth space with stick and poke tats, i love the design.
+    </p>
+
+    <a href="https://sanguinariacanadensis.neocities.org" target="_blank" style="display:block;text-align:center;">
+      <img src="https://sanguinariacanadensis.neocities.org/egress/button.png" alt="Sanguinaria Canadensis" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+    <p style="color:antiquewhite;text-align:center;">
+      monotonous reign's design really makes me think of the anime steins gate. Cool music
+    </p>
+
+    <a href="https://monotonousreign.neocities.org/" target="_blank" style="display:block;text-align:center;">
+      <img src="images/buttonlinks/monotonous reign.webp" alt="Monotonous Reign" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+    <p style="color:antiquewhite;text-align:center;">
+      no longer updated, but superb, old school, lolita fashion personal blog
+    </p>
+
+    <a href="https://neogirlcult.neocities.org/" target="_blank" style="display:block;text-align:center;">
+      <img src="images/buttonlinks/neobanner.gif" alt="Neo Girl Cult" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+    <p style="color:antiquewhite;text-align:center;">
+      Amazing medieval hell inspired website the animations are crazyyy (the woman behind it makes amazing medieval costumes)
+    </p>
+
+    <a href="https://hell-mouth.neocities.org/" target="_blank" style="display:block;text-align:center;">
+      <img src="images/buttonlinks/hellmouth_button1.gif" alt="Hell Mouth" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+    <p style="color:antiquewhite;text-align:center;">
+      Incredible animator, feels like older brother core
+    </p>
+
+    <a href="https://bedr00mz.neocities.org/" target="_blank" style="display:block;text-align:center;">
+      <img src="images/buttonlinks/Bedr00mZ_Button5_2026.gif" alt="Bedr00mZ" style="margin:0 auto;">
+    </a>
+
+    <img src="images/teeth.gif" alt="Teeth" style="display:block;margin:0 auto;">
+
+  </div>
+</div>
+
+<script>
+const flashlight = document.getElementById("flashlight");
+
+document.addEventListener("mousemove", (e) => {
+  flashlight.style.background = `
+    radial-gradient(
+      circle 450px at ${e.clientX}px ${e.clientY}px,
+      transparent 0%,
+      rgba(0, 0, 0, 0.88) 75%
+    )
+  `;
+});
+</script>
+
+</body>
+</html>
+```

@@ -4,40 +4,212 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>scarletbodhisattva</title>
+    <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" type="text/css" href="style.css">
-</head>
-<body>
-
+    
     <style>
         body {
-        
             background-color: black;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            cursor: url('cursor/idle.cur'), default;
-
+            cursor: url('cursor/idle.cur'), pointer;
             height: 100vh;
             margin: 0;
         }
+.blog-container {
+        width: 90%;
+        max-width: 500px;
+        height: 60vh;
+        overflow: auto;
+        border-radius: 8px;
+        padding: 16px;
+        background: rgba(0,0,0,0.45);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        color: #fff;
+        position: fixed;
+        left:80%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+        .intro-box {
+            position: fixed;
+            right: 32px;
+            top: 120px;
+            width: 320px;
+            max-width: 35%;
+            min-width: 200px;
+            height: 300px;
+            padding: 16px;
+            color: antiquewhite;
+            background: rgba(0,0,0,0.45);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 10px;
+            overflow: auto;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+            outline: none;
+        }
+   
+        .intro-box::-webkit-scrollbar { width: 10px; background: transparent; }
+        .intro-box::-webkit-scrollbar-track { background: transparent; }
+        .intro-box::-webkit-scrollbar-thumb { background: transparent; border-radius: 8px; border: none; box-shadow: none; }
+        .intro-box::-webkit-scrollbar-thumb:hover { background: transparent; }
+
+      
+        /* Firefox: make scrollbar transparent */
+        .intro-box { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+button {
+    transition: transform 0.3s ease-in-out;
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent; 
+    border: none;
+    padding: 0; 
+    width: 250px;
+    height: 250px;
+    cursor: pointer;
+    display: block;
+    outline: none; 
+}
+
+      
+        button:hover {
+            transform: rotate(10deg) scale(1.05);
+        }
+
+        
+        
+        .oracle-button,
+        .blog-button,
+        .saves-button,
+        .portfolio-button {
+            position: fixed;
+            width: clamp(120px, 20vw, 250px);
+            height: clamp(120px, 20vw, 250px);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+       
+        .oracle-button { top: 6vh; left: 30vw; background-image: url(images/oraclebutton.png); }
+        .blog-button   { top: 34vh; left: 28vw; background-image: url(images/blogbutton.png); }
+        .saves-button  { top: 50vh; left: 38vw; background-image: url(images/savesbutton.png); }
+        .portfolio-button { top: 12vh; left: 40vw; background-image: url(images/portofoliobutton.png); }
+
+        @media (max-width: 900px) {
+            .oracle-button  { left: auto; right: 5vw; top: 10vh; }
+            .portfolio-button { left: auto; right: 5vw; top: 26vh; }
+            .blog-button    { left: auto; right: 5vw; top: 42vh; }
+            .saves-button   { left: auto; right: 5vw; top: 58vh; }
+        }
+
+        @media (max-width: 480px) {
+            .oracle-button,
+            .blog-button,
+            .saves-button,
+            .portfolio-button {
+                width: clamp(90px, 30vw, 140px);
+                height: clamp(90px, 30vw, 140px);
+                right: auto;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            .oracle-button  { top: 12vh; }
+            .portfolio-button { top: 30vh; }
+            .blog-button    { top: 48vh; }
+            .saves-button   { top: 66vh; }
+        }
     </style>
-    
+</head>
+<body>
+
+<a href="construction.html"><button class="oracle-button" style="transform: rotate(+5deg);"></button></a>
+<a href="blog index.html"><button class="blog-button" style="transform: rotate(-7deg);"></button></a>
+<a href="saves.html"><button class="saves-button" style="transform: rotate(+2deg);"></button></a>
+<a href="construction.html"><button class="portfolio-button" style="transform: rotate(-4deg);"></button></a>
+
+    <div class="blog-container" style="left:80%; text-align:center;">
+        <img src="images/candle love .gif" alt="torche" style="width:15%;height:auto;object-fit:contain;margin:0 auto 20px;display:block;">
+        <h4>le soleil est noir -
+la beauté d’un être est le fond- des
+caves un cri  
+de la nuit définitive -
+ce qui aime dans la lumière - 
+le frisson dont elle est glacée - 
+est le désir de la nuit </h4>
+<h4> G. Bataille - <i> L'archangélique</i> </h4>
+<h4> Welcome to my little escape from the bloated mainstream media. This is my creative outlet and my way to feel less paranoid about the surveillance state. Parts are still in construction and more blogs are being written.  </h4>
+<h4> You'll find my socials neverthesless below, but don't say you came from here :). If you've arrive here by a card i gave to you just know that you're super cool.  </h4>
+<h4> click the picture to listen to my current earworm. </h4>
+<h4> If you want to explore other websites, <a href="Cool websitez.html" style="text-decoration: none; color: rgb(178, 0, 0);">click this link</a></h4>
+<h4> if you want to leave a message <a href="Guestbook.html" style="text-decoration: none; color: rgb(178, 0, 0);">click this one</a></h4>
+<h4> socials : scarletbodhisattva</h4>
+<h4> Spinning on Ribbon - Mors Syphilitica </h4>
+        <img id="portrait-btn" src="images/portrait of lord scarlet.png" alt="my portrait" style="width:40% ;height:auto;object-fit:contain;margin:0 auto 20px;display:block;cursor:pointer;">
+        <audio id="portrait-audio" preload="none">
+            <source src="audio/Mors Syphilitica - Spinning on Ribbon.mp3" type="audio/mpeg">
+        </audio>
+
+   </div>
     <audio id="background-audio" loop>
-        <source src="audio/main page .mp3" type="audio/mpeg" />
+        <source src="audio/main_page.mp3" type="audio/mpeg">
     </audio>
 
-    <script src="script.js"></script>
-    
-    <img src="images/au menu.jpg" alt="Menu Image" style="max-width: 100%; height: auto; opacity: 0.70;">
-    
+    <audio id="hover-sound">
+        <source src="audio/hover.mp3" type="audio/mpeg">
+    </audio>
+
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             var audio = document.getElementById('background-audio');
-            audio.play().catch(function(error) {
-                console.error('Error playing audio:', error);
-            });
+            var hoverSound = document.getElementById('hover-sound');
+
+            var portraitBtn = document.getElementById('portrait-btn');
+            var portraitAudio = document.getElementById('portrait-audio');
+            if (portraitBtn && portraitAudio) {
+                portraitBtn.addEventListener('click', function() {
+                    if (portraitAudio.paused) {
+                        portraitAudio.currentTime = 0;
+                        portraitAudio.volume = 0.9;
+                        portraitAudio.play().catch(function(e){ console.error('play error', e); });
+                    } else {
+                        portraitAudio.pause();
+                        portraitAudio.currentTime = 0;
+                    }
+                });
+            }
+
+            function enableAudio() {
+                audio.volume = 0.6; 
+                audio.play().catch(function(error) {
+                    console.error('Error playing background audio:', error);
+                });
+                document.removeEventListener('click', enableAudio);
+            }
+
+            var fadeInText = document.querySelector('h2');
+            fadeInText.style.transition = 'opacity 2s';
+            fadeInText.style.opacity = 1;
+
+            document.addEventListener('click', enableAudio);
         });
     </script>
+
+
+    <img src="images/aumenu.png" alt="Menu Image" style="max-width: 100%; height: auto; opacity: 1;">
+
+    
+<h2 class="site-title">Scarlet Bodhisattva</h2>
+  
+    <script>
+    
+       
+    </script>
+
 </body>
 </html>
