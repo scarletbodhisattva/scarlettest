@@ -9,6 +9,10 @@
     font-family:paragrah;
     src: url(font/alagard.ttf);
 }
+@font-face {
+    font-family: h2;
+    src: url(font/DeiGrat.ttf);
+}
 h1 {
     font-family:gothic-pixel;
     font-size: 50px;
@@ -21,4 +25,17 @@ h4 {
     font-family:paragrah;
     font-size: 15px;
     color: #ffffff;
+}
+h2 {
+    font-family: h2;
+    font-size: 35px;
+}
+.site-title {
+    color: white;
+    position: fixed;
+    bottom: 5vh;
+    left: 10vw;
+    font-size: clamp(1.2rem, 2vw, 2rem);
+    opacity: 1;
+    z-index: 10;
 }
