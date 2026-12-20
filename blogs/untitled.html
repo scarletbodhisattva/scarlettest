@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+<style>
+       body {
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: url('cursor/idle.cur'), pointer;
+            margin: 0;
+       }
+
+       .back-gif {
+           position: fixed;
+           top: 70px;
+           left: 70px;
+           z-index: 999;
+           display: block;
+       }
+       .back-gif img {
+           width: 100px;
+           height: 100px;
+           object-fit: contain;
+           border-radius: 6px;
+           cursor: pointer;
+           transition: transform 120ms ease;
+       }
+       .back-gif img:active { transform: scale(0.96); }
+</style>
+</head>
+<body>
+    <a href="../blog index.html" class="back-gif" aria-label="Back to blog index">
+        <img src="../images/candleburnig.gif" alt="Back to blog index">
+    </a>
+       </a>
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:100vh;background-color:black;background-size:cover;background-position:center;margin:0;padding:20px;position:relative;z-index:1;">
+    <img src="..blogs/elayer1untitled.png" alt="blog 2 image" style="width:80%;max-width:300px;height:auto;object-fit:contain;margin-bottom:20px;z-index:3;">
+    <div style="max-width:600px;padding:40px;background-color:transparent;border:none;border-radius:8px;position:relative;z-index:2;">
+        <h2 style="color:antiquewhite;text-align:center;">untitled</h2>
+        <p style="color:antiquewhite;text-align:center;"> December 25 2026</p>
+        <p style="color:antiquewhite;text-align:center;">
+        </p>
+    </body>
+</html>
